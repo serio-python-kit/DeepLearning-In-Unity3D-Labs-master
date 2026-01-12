@@ -68,7 +68,7 @@ Target Device Hardware Generation
 **Step 4** : Go to Frameworks directory and Change StableDiffusionFramework Target Membership Unity-iPhone to UnityFramework
 
 **Step 5** : Set StableDiffusionFramework to Embed & Sign
-
+dfa
 <p align="center">
     <img src="Assets/stablediffusion/stablediffusion_xcodesettings.png" width="500dp">
 </p>
